@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d29">
+  <meta name="description" content="موقع تعريفي عن السلطان قابوس بن سعيد، قائد النهضة العُمانية الحديثة وإرثه في بناء عُمان.">
+  <title>قابوس بن سعيد | سيرة قائد ونهضة وطن</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #172f2b;
+      --deep: #102d29;
+      --green: #214e43;
+      --gold: #c9a76a;
+      --sand: #f4f0e7;
+      --paper: #fbfaf6;
+      --muted: #6f7770;
+      --line: rgba(23, 47, 43, .14);
+      --serif: "Amiri", Georgia, serif;
+      --sans: "IBM Plex Sans Arabic", Tahoma, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: var(--sans); line-height: 1.8; }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); font-size: .78rem; font-weight: 700; letter-spacing: .12em; }
+    .eyebrow::before { content: ""; width: 30px; height: 1px; background: currentColor; }
+    .section-heading { max-width: 680px; margin-bottom: 42px; }
+    .section-heading h2 { margin: 10px 0 12px; font: 700 clamp(2rem, 4vw, 3.35rem)/1.3 var(--serif); }
+    .section-heading p { max-width: 620px; margin: 0; color: var(--muted); }
+
+    .topbar { position: sticky; z-index: 20; top: 0; border-bottom: 1px solid rgba(255,255,255,.1); background: rgba(16,45,41,.96); color: #fff; backdrop-filter: blur(14px); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: flex; align-items: center; gap: 11px; color: #fff; text-decoration: none; font-weight: 700; white-space: nowrap; }
+    .brand-mark { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); font: 700 1.15rem var(--serif); }
+    .nav-links { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 32px); margin: 0; padding: 0; list-style: none; }
+    .nav-links a { color: rgba(255,255,255,.79); font-size: .87rem; text-decoration: none; transition: color .2s; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--gold); }
+    .nav-cta { padding: 9px 16px; border: 1px solid rgba(201,167,106,.65); border-radius: 2px; color: var(--gold) !important; }
+
+    .hero { position: relative; overflow: hidden; min-height: 670px; display: flex; align-items: center; background: var(--deep); color: #fff; }
+    .hero::before { position: absolute; inset: 0; content: ""; background: linear-gradient(90deg, rgba(10,31,29,.97) 0%, rgba(10,31,29,.9) 42%, rgba(10,31,29,.55) 100%), url("https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=2000&q=85") center 52%/cover; }
+    .hero::after { position: absolute; inset: auto 0 0; height: 130px; content: ""; background: linear-gradient(transparent, rgba(10,31,29,.55)); }
+    .hero-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 40px; padding-block: 70px; }
+    .hero-copy { max-width: 650px; }
+    .hero h1 { margin: 20px 0 12px; font: 700 clamp(3rem, 7vw, 5.9rem)/1.16 var(--serif); letter-spacing: -.025em; }
+    .hero h1 span { display: block; color: var(--gold); font-size: .53em; font-weight: 400; letter-spacing: 0; }
+    .hero-lead { max-width: 520px; margin: 22px 0 30px; color: rgba(255,255,255,.78); font-size: 1.06rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 10px 21px; border: 1px solid var(--gold); background: var(--gold); color: var(--deep); font: 600 .9rem var(--sans); text-decoration: none; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); background: #d7bc8b; }
+    .button-outline { background: transparent; color: #fff; }
+    .button-outline:hover { background: rgba(255,255,255,.12); }
+    .hero-portrait { position: relative; justify-self: center; width: min(100%, 390px); height: 500px; padding: 13px; border: 1px solid rgba(201,167,106,.55); }
+    .hero-portrait::before { position: absolute; z-index: 0; top: 28px; right: 28px; bottom: -16px; left: -16px; border: 1px solid rgba(201,167,106,.34); content: ""; }
+    .hero-portrait img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; object-position: center 18%; filter: saturate(.78); }
+    .photo-credit { position: absolute; z-index: 2; right: 20px; bottom: 20px; left: 20px; color: rgba(255,255,255,.78); font-size: .68rem; text-shadow: 0 1px 5px #000; }
+    .photo-credit a { color: inherit; }
+
+    .facts { position: relative; z-index: 2; margin-top: -1px; background: var(--deep); color: #fff; }
+    .facts-grid { display: grid; grid-template-columns: repeat(4, 1fr); padding-block: 25px; }
+    .fact { padding: 5px 25px; border-left: 1px solid rgba(255,255,255,.15); }
+    .fact:last-child { border-left: 0; }
+    .fact strong { display: block; color: var(--gold); font: 700 1.9rem var(--serif); }
+    .fact span { color: rgba(255,255,255,.7); font-size: .82rem; }
+
+    .intro { padding-block: 110px; background: var(--paper); }
+    .intro-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: 80px; }
+    .intro-art { position: relative; min-height: 430px; background: #e8e1d3; }
+    .intro-art img { width: 100%; height: 430px; object-fit: cover; }
+    .intro-art::after { position: absolute; right: -18px; bottom: -18px; z-index: 0; width: 45%; height: 44%; border: 1px solid var(--gold); content: ""; }
+    .intro-art img { position: relative; z-index: 1; }
+    .intro-copy h2 { margin: 12px 0 20px; font: 700 clamp(2rem, 4vw, 3.1rem)/1.35 var(--serif); }
+    .intro-copy p { color: var(--muted); }
+    .intro-quote { margin-top: 28px; padding: 16px 21px; border-right: 3px solid var(--gold); background: #f3efe6; color: var(--green); font: 700 1.18rem/1.7 var(--serif); }
+    .credit-note { display: block; margin-top: 10px; color: var(--muted); font: 400 .7rem var(--sans); }
+
+    .timeline-section { padding-block: 100px; background: var(--sand); }
+    .timeline { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+    .timeline::before { position: absolute; top: 12px; right: 10px; left: 10px; height: 1px; background: rgba(33,78,67,.25); content: ""; }
+    .timeline-item { position: relative; padding-top: 40px; }
+    .timeline-item::before { position: absolute; top: 5px; right: 0; width: 14px; height: 14px; border: 3px solid var(--sand); border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 1px var(--gold); content: ""; }
+    .timeline-item time { color: var(--green); font: 700 1.45rem var(--serif); }
+    .timeline-item h3 { margin: 8px 0; font-size: 1rem; }
+    .timeline-item p { margin: 0; color: var(--muted); font-size: .86rem; }
+
+    .pillars { padding-block: 100px; }
+    .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .pillar { min-height: 245px; padding: 29px; border: 1px solid var(--line); background: #fff; transition: transform .25s, box-shadow .25s; }
+    .pillar:hover { transform: translateY(-5px); box-shadow: 0 14px 36px rgba(23,47,43,.08); }
+    .pillar-number { color: var(--gold); font: 700 1.2rem var(--serif); }
+    .pillar h3 { margin: 15px 0 10px; font: 700 1.35rem var(--serif); }
+    .pillar p { margin: 0; color: var(--muted); font-size: .88rem; }
+
+    .gallery-section { padding-block: 100px; background: var(--deep); color: #fff; }
+    .gallery-section .section-heading p { color: rgba(255,255,255,.64); }
+    .gallery-grid { display: grid; grid-template-columns: 1.25fr .75fr .75fr; grid-template-rows: 230px 230px; gap: 13px; }
+    .gallery-card { position: relative; overflow: hidden; background: #2b4941; }
+    .gallery-card:first-child { grid-row: span 2; }
+    .gallery-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+    .gallery-card:hover img { transform: scale(1.04); }
+    .gallery-card::after { position: absolute; inset: 35% 0 0; background: linear-gradient(transparent, rgba(9,24,22,.86)); content: ""; }
+    .gallery-caption { position: absolute; z-index: 1; right: 20px; bottom: 16px; left: 16px; }
+    .gallery-caption strong { display: block; font: 700 1.2rem var(--serif); }
+    .gallery-caption small { color: rgba(255,255,255,.7); font-size: .72rem; }
+    .gallery-caption a { color: inherit; }
+
+    .videos { padding-block: 100px; }
+    .video-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .video-card { overflow: hidden; border: 1px solid var(--line); background: #fff; text-decoration: none; transition: transform .25s, box-shadow .25s; }
+    .video-card:hover { transform: translateY(-4px); box-shadow: 0 14px 36px rgba(23,47,43,.1); }
+    .video-thumb { position: relative; height: 205px; overflow: hidden; background: var(--deep); }
+    .video-thumb img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.76); transition: transform .4s; }
+    .video-card:hover .video-thumb img { transform: scale(1.04); }
+    .play { position: absolute; top: 50%; left: 50%; display: grid; width: 54px; height: 54px; place-items: center; transform: translate(-50%,-50%); border: 1px solid rgba(255,255,255,.7); border-radius: 50%; background: rgba(16,45,41,.68); color: #fff; font-size: 1.05rem; }
+    .video-info { padding: 19px 21px 22px; }
+    .video-info small { color: var(--gold); font-weight: 700; }
+    .video-info h3 { margin: 5px 0 7px; font: 700 1.2rem var(--serif); }
+    .video-info p { margin: 0; color: var(--muted); font-size: .83rem; }
+    .video-disclaimer { margin-top: 18px; color: var(--muted); font-size: .75rem; }
+
+    .closing { padding-block: 75px; background: #e9e3d6; text-align: center; }
+    .closing blockquote { max-width: 820px; margin: 14px auto; color: var(--green); font: 700 clamp(1.7rem, 4vw, 2.8rem)/1.6 var(--serif); }
+    .closing p { margin: 0; color: var(--muted); font-size: .82rem; }
+    footer { padding-block: 27px; background: var(--deep); color: rgba(255,255,255,.7); font-size: .78rem; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .footer-inner a { color: var(--gold); }
+
+    @media (max-width: 900px) {
+      .nav-links { gap: 13px; }
+      .nav-links a { font-size: .78rem; }
+      .hero-inner { grid-template-columns: 1fr .7fr; gap: 24px; }
+      .hero-portrait { height: 410px; }
+      .intro-grid { gap: 42px; }
+      .gallery-grid { grid-template-rows: 200px 200px; }
+    }
+    @media (max-width: 680px) {
+      html { scroll-padding-top: 65px; }
+      .wrap { width: min(100% - 34px, 540px); }
+      .nav { min-height: 64px; flex-wrap: wrap; gap: 0; padding-block: 9px; }
+      .brand { font-size: .92rem; }
+      .brand-mark { width: 33px; height: 33px; }
+      .nav-links { width: 100%; justify-content: space-between; gap: 8px; overflow-x: auto; padding: 7px 0 1px; }
+      .nav-links a { white-space: nowrap; font-size: .73rem; }
+      .nav-cta { padding: 4px 8px; }
+      .hero { min-height: initial; }
+      .hero::before { background-position: 55% center; }
+      .hero-inner { grid-template-columns: 1fr; gap: 32px; padding-block: 58px 48px; }
+      .hero h1 { font-size: clamp(3rem, 16vw, 4.8rem); }
+      .hero-lead { font-size: .96rem; }
+      .hero-portrait { width: min(76%, 310px); height: 375px; margin-inline: auto; }
+      .facts-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 0; padding-block: 23px; }
+      .fact { padding-inline: 16px; }
+      .fact:nth-child(2) { border-left: 0; }
+      .fact strong { font-size: 1.6rem; }
+      .intro, .timeline-section, .pillars, .gallery-section, .videos { padding-block: 70px; }
+      .intro-grid { grid-template-columns: 1fr; gap: 36px; }
+      .intro-art, .intro-art img { min-height: 300px; height: 300px; }
+      .section-heading { margin-bottom: 30px; }
+      .timeline { grid-template-columns: 1fr; gap: 5px; padding-right: 23px; }
+      .timeline::before { top: 4px; right: 6px; left: auto; width: 1px; height: calc(100% - 8px); }
+      .timeline-item { padding: 0 15px 22px 0; }
+      .timeline-item::before { top: 7px; right: -23px; }
+      .pillar-grid, .video-grid { grid-template-columns: 1fr; }
+      .pillar { min-height: initial; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 250px 170px 170px; }
+      .gallery-card:first-child { grid-column: span 2; grid-row: auto; }
+      .gallery-caption { right: 12px; bottom: 10px; }
+      .gallery-caption strong { font-size: 1rem; }
+      .video-thumb { height: 220px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="التنقل الرئيسي">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">ق</span><span>قابوس بن سعيد</span></a>
+      <ul class="nav-links">
+        <li><a href="biography.html">السيرة</a></li>
+        <li><a href="timeline.html">محطات</a></li>
+        <li><a href="achievements.html">الإنجازات</a></li>
+        <li><a href="gallery.html">معرض الصور</a></li>
+        <li><a class="nav-cta" href="videos.html">الفيديوهات</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">سيرة قائد ونهضة وطن</span>
+          <h1>السلطان قابوس <span>بن سعيد آل سعيد</span></h1>
+          <p class="hero-lead">قائدٌ ارتبط اسمه ببناء عُمان الحديثة، وبمسيرة امتدت قرابة خمسة عقود من التنمية والعمل من أجل الإنسان والسلام.</p>
+          <div class="hero-actions">
+            <a class="button" href="#story">اكتشف سيرته <span aria-hidden="true">←</span></a>
+            <a class="button button-outline" href="#videos">شاهد الفيديوهات <span aria-hidden="true">▷</span></a>
+          </div>
+        </div>
+        <figure class="hero-portrait">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Official_portrait_of_Sultan_Qaboos_bin_Said.jpg" alt="الصورة الرسمية للسلطان قابوس بن سعيد" fetchpriority="high">
+          <figcaption class="photo-credit">الصورة: <a href="https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sultan_Qaboos_bin_Said.jpg" target="_blank" rel="noopener noreferrer">ويكيميديا كومنز</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="معلومات سريعة">
+      <div class="facts-grid wrap">
+        <div class="fact"><strong>1940</strong><span>الميلاد في مدينة صلالة</span></div>
+        <div class="fact"><strong>1970</strong><span>بداية النهضة العُمانية الحديثة</span></div>
+        <div class="fact"><strong>49 عاماً</strong><span>مسيرة في قيادة عُمان</span></div>
+        <div class="fact"><strong>2020</strong><span>رحيله في العاشر من يناير</span></div>
+      </div>
+    </section>
+
+    <section class="intro" id="story">
+      <div class="intro-grid wrap">
+        <figure class="intro-art">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Sultan_Qaboos_Grand_Mosque_Muscat_06.JPG" alt="جامع السلطان قابوس الأكبر في مسقط" loading="lazy">
+        </figure>
+        <div class="intro-copy">
+          <span class="eyebrow">من صلالة إلى عُمان</span>
+          <h2>حكاية وطنٍ بدأ فصلاً جديداً</h2>
+          <p>وُلد السلطان قابوس بن سعيد في 18 نوفمبر 1940 في مدينة صلالة بمحافظة ظفار. تلقّى تعليمه في عُمان، ثم واصل دراسته في المملكة المتحدة، والتحق بالأكاديمية العسكرية الملكية ساندهيرست.</p>
+          <p>في 23 يوليو 1970 تولّى مقاليد الحكم، معلناً بداية مرحلة جديدة عُرفت بالنهضة العُمانية. وضع بناء الإنسان وتطوير التعليم والصحة والبنية الأساسية في صميم مسيرة الدولة، مع الحفاظ على الهوية العُمانية وموروثها الثقافي.</p>
+          <div class="intro-quote">جعل بناء الإنسان وتطوير حياته محوراً أساسياً في مسيرة التنمية العُمانية.<span class="credit-note">من أبرز ملامح النهضة العُمانية الحديثة</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">محطات في مسيرته</span>
+          <h2>رحلة بناء ممتدة</h2>
+          <p>أبرز التواريخ التي شكّلت سيرة السلطان قابوس ومسيرة عُمان الحديثة.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <time datetime="1940">1940</time>
+            <h3>الميلاد في صلالة</h3>
+            <p>وُلد في 18 نوفمبر، ونشأ في أسرة آل سعيد في محافظة ظفار.</p>
+          </article>
+          <article class="timeline-item">
+            <time datetime="1970-07-23">1970</time>
+            <h3>بداية النهضة</h3>
+            <p>تولّى الحكم في 23 يوليو، وبدأت مرحلة التحول وبناء مؤسسات الدولة.</p>
+          </article>
+          <article class="timeline-item">
+            <time datetime="1996">1996</time>
+            <h3>النظام الأساسي للدولة</h3>
+            <p>صدر النظام الأساسي للدولة منظماً للمبادئ العامة وبنية مؤسسات الحكم.</p>
+          </article>
+          <article class="timeline-item">
+            <time datetime="2020-01-10">2020</time>
+            <h3>وداع عُمان</h3>
+            <p>رحل في 10 يناير، بعد مسيرة قيادة امتدت لنحو خمسين عاماً.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars" id="legacy">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">ملامح النهضة</span>
+          <h2>إنجازات تركت أثراً</h2>
+          <p>شهدت عُمان خلال عهده توسعاً كبيراً في الخدمات العامة ومؤسسات الدولة، وشملت مسيرة التحديث مختلف أنحاء البلاد.</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar"><span class="pillar-number">01 / التعليم</span><h3>مدارس وجامعات</h3><p>اتسعت فرص التعليم، وتأسست جامعة السلطان قابوس، إلى جانب انتشار المدارس ومؤسسات التعليم العالي في المحافظات.</p></article>
+          <article class="pillar"><span class="pillar-number">02 / الصحة</span><h3>رعاية صحية أوسع</h3><p>تطورت المستشفيات والمراكز الصحية والخدمات الطبية، لتصل الرعاية إلى عدد أكبر من المواطنين في مختلف المناطق.</p></article>
+          <article class="pillar"><span class="pillar-number">03 / البنية الأساسية</span><h3>ربط المدن والقرى</h3><p>توسعت شبكات الطرق والموانئ والمطارات والاتصالات، وأسهمت في تعزيز الترابط والتنمية الاقتصادية.</p></article>
+          <article class="pillar"><span class="pillar-number">04 / الثقافة</span><h3>هوية راسخة</h3><p>حظيت الفنون والتراث العُماني باهتمام، وعُزز حضور الموسيقى والعمارة والآثار في الحياة الثقافية.</p></article>
+          <article class="pillar"><span class="pillar-number">05 / السياسة الخارجية</span><h3>دبلوماسية هادئة</h3><p>عرفت عُمان بسياسة خارجية متوازنة، وبجهود الحوار والوساطة وبناء علاقات الصداقة والتعاون.</p></article>
+          <article class="pillar"><span class="pillar-number">06 / البيئة</span><h3>صون الطبيعة</h3><p>شهدت البلاد مبادرات لحماية الحياة الفطرية والمحميات الطبيعية، إلى جانب ترسيخ الوعي بقيمة البيئة العُمانية.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">عُمان في صور</span>
+          <h2>ملامح من إرث الوطن</h2>
+          <p>من عمارة مسقط إلى تضاريس عُمان المتنوعة، مشاهد تلخّص جمال المكان الذي احتضن النهضة.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1100&q=85" alt="كثبان رملية ذهبية" loading="lazy">
+            <figcaption class="gallery-caption"><strong>رمال عُمان</strong><small>الصحراء جزء من ذاكرة المكان وهويته</small></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Sultan_Qaboos_Grand_Mosque_Muscat_06.JPG" alt="واجهة جامع السلطان قابوس الأكبر" loading="lazy">
+            <figcaption class="gallery-caption"><strong>جامع السلطان قابوس الأكبر</strong><small><a href="https://commons.wikimedia.org/wiki/File:Sultan_Qaboos_Grand_Mosque_Muscat_06.JPG" target="_blank" rel="noopener noreferrer">الصورة: ويكيميديا كومنز</a></small></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="قمم جبلية شاهقة" loading="lazy">
+            <figcaption class="gallery-caption"><strong>جبال شامخة</strong><small>تنوع طبيعي يمتد من الجبل إلى البحر</small></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="منظر طبيعي عند الغروب" loading="lazy">
+            <figcaption class="gallery-caption"><strong>طبيعة عُمان</strong><small>مشاهد تجمع السكون واتساع الأفق</small></figcaption>
+          </figure>
+        </div>
+        <p class="video-disclaimer">الصور الخارجية من ويكيميديا كومنز وUnsplash؛ قد يتطلب عرضها اتصالاً بالإنترنت.</p>
+      </div>
+    </section>
+
+    <section class="videos" id="videos">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">شاهد واستكشف</span>
+          <h2>فيديوهات عن السلطان قابوس وعُمان</h2>
+          <p>اختر موضوعاً لفتح نتائج الفيديوهات المرتبطة به على يوتيوب.</p>
+        </div>
+        <div class="video-grid">
+          <a class="video-card" href="https://www.youtube.com/results?search_query=السلطان+قابوس+بن+سعيد+فيلم+وثائقي" target="_blank" rel="noopener noreferrer" aria-label="ابحث عن فيلم وثائقي عن السلطان قابوس على يوتيوب">
+            <div class="video-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Official_portrait_of_Sultan_Qaboos_bin_Said.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div>
+            <div class="video-info"><small>سيرة ومسيرة</small><h3>السلطان قابوس: حكاية قائد</h3><p>شاهد أفلاماً وثائقية وتقارير عن حياته ومسيرته.</p></div>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/results?search_query=النهضة+العمانية+السلطان+قابوس+إنجازات" target="_blank" rel="noopener noreferrer" aria-label="ابحث عن فيديوهات النهضة العمانية على يوتيوب">
+            <div class="video-thumb"><img src="https://upload.wikimedia.org/wikipedia/commons/b/be/Sultan_Qaboos_Grand_Mosque_Muscat_06.JPG" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div>
+            <div class="video-info"><small>بناء وتنمية</small><h3>النهضة العُمانية الحديثة</h3><p>تقارير مصورة عن التحول والتنمية في عُمان.</p></div>
+          </a>
+          <a class="video-card" href="https://www.youtube.com/results?search_query=عمان+السلطان+قابوس+صلالة+مسقط+تاريخ" target="_blank" rel="noopener noreferrer" aria-label="ابحث عن فيديوهات عن تاريخ عمان وصلالة ومسقط">
+            <div class="video-thumb"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=85" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></div>
+            <div class="video-info"><small>عُمان والمكان</small><h3>من صلالة إلى مسقط</h3><p>اكتشف مشاهد من عُمان وتاريخها ومدنها.</p></div>
+          </a>
+        </div>
+        <p class="video-disclaimer">تُفتح نتائج البحث في يوتيوب لتختار الفيديو المناسب؛ يلزم الاتصال بالإنترنت لمشاهدتها.</p>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <span class="eyebrow">إرث مستمر</span>
+        <blockquote>تبقى مسيرة السلطان قابوس حاضرة في ذاكرة عُمان، وفي ما شهدته البلاد من بناء وتحديث.</blockquote>
+        <p>رحمه الله — 18 نوفمبر 1940 · 10 يناير 2020</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <span>موقع تعريفي عن السلطان قابوس بن سعيد</span>
+      <span>أُعدّ للتعريف بالسيرة والنهضة العُمانية · <a href="#home">العودة للأعلى ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>
